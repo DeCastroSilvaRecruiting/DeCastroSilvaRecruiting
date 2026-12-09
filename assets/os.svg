@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="206" viewBox="0 0 560 206">
+<defs>
+ <linearGradient id="ink" x2="1" y2=".45"><stop stop-color="#071322"/><stop offset="1" stop-color="#362655"/></linearGradient>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c8bafd" opacity=".22"/></pattern>
+ <clipPath id="frame"><rect width="560" height="206" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#frame)" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" fill="white">
+<rect width="560" height="206" fill="url(#ink)"/>
+<rect width="560" height="206" fill="url(#dots)"/>
+<path transform="translate(438 120)" d="M-86 8L0 -34 86 8 0 50Z" fill="#493891" stroke="#d7ccff" stroke-width="2"/><path transform="translate(438 86)" d="M-86 8L0 -34 86 8 0 50Z" fill="#7864bb" stroke="#d7ccff" stroke-width="2"/><path transform="translate(438 52)" d="M-86 8L0 -34 86 8 0 50Z" fill="#bcaafa" stroke="#d7ccff" stroke-width="2"/><text x="25" y="47" font-size="16" fill="#c8bafd" letter-spacing="2">WORKSPACE</text>
+<text x="23" y="112" font-size="35" font-weight="bold" letter-spacing="-1.5">De Castro OS</text>
+<path d="M28 169l23-23m-19 0h19v19" stroke="#c8bafd" stroke-width="3" fill="none"/>
+</g></svg>

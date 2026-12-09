@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+<defs>
+ <linearGradient id="ink" x2="1" y2=".45"><stop stop-color="#071322"/><stop offset="1" stop-color="#104763"/></linearGradient>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#7ee7f8" opacity=".22"/></pattern>
+ <clipPath id="frame"><rect width="1200" height="380" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#frame)" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" fill="white">
+<rect width="1200" height="380" fill="url(#ink)"/>
+<rect width="1200" height="380" fill="url(#dots)"/>
+<g transform="translate(923 185) rotate(-20)" fill="none" stroke="#65dafa"><ellipse rx="17" ry="156" opacity=".45"/><ellipse rx="34" ry="156" opacity=".45"/><ellipse rx="51" ry="156" opacity=".45"/><ellipse rx="68" ry="156" opacity=".45"/><ellipse rx="85" ry="156" opacity=".45"/><ellipse rx="102" ry="156" opacity=".45"/><ellipse rx="119" ry="156" opacity=".45"/><ellipse rx="136" ry="156" opacity=".45"/><ellipse rx="153" ry="156" opacity=".45"/><ellipse cy="-130" rx="86.2" ry="9" opacity=".4"/><ellipse cy="-104" rx="116.3" ry="9" opacity=".4"/><ellipse cy="-78" rx="135.1" ry="9" opacity=".4"/><ellipse cy="-52" rx="147.1" ry="9" opacity=".4"/><ellipse cy="-26" rx="153.8" ry="9" opacity=".4"/><ellipse cy="0" rx="156.0" ry="9" opacity=".4"/><ellipse cy="26" rx="153.8" ry="9" opacity=".4"/><ellipse cy="52" rx="147.1" ry="9" opacity=".4"/><ellipse cy="78" rx="135.1" ry="9" opacity=".4"/><ellipse cy="104" rx="116.3" ry="9" opacity=".4"/><ellipse cy="130" rx="86.2" ry="9" opacity=".4"/><ellipse rx="255" ry="78" stroke-width="2"/><ellipse rx="224" ry="192" opacity=".35"/>
+<circle cx="255" cy="0" r="7" fill="white"/><circle cx="-181" cy="55" r="8" fill="#7ee7f8"/><circle cx="0" cy="-156" r="5" fill="white"/></g>
+<text x="54" y="68" font-size="19" letter-spacing="4" fill="#7ee7f8">DE CASTRO SILVA  /  RECRUITING</text>
+<text x="50" y="154" font-size="65" font-weight="bold" letter-spacing="-3">Technical hiring.</text>
+<text x="50" y="228" font-size="65" fill="#a2edfa" letter-spacing="-3">Tools I build.</text>
+<rect x="54" y="275" width="290" height="58" rx="29" fill="#80e4f7"/>
+<text x="82" y="312" font-size="22" font-weight="bold" fill="#06192c">View portfolio</text>
+<path d="M293 312l15-15m-14 0h14v14" stroke="#06192c" stroke-width="3" fill="none"/>
+</g></svg>

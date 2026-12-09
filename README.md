@@ -1,25 +1,40 @@
-# [Explore my portfolio →](https://decastrosilvarecruiting.github.io/decastro-os/portfolio/)
+[![Technical hiring and tools I build — explore my portfolio](assets/portfolio.svg)](https://decastrosilvarecruiting.github.io/decastro-os/portfolio/)
 
-## Selected projects
+I recruit engineers across electronics, hardware, firmware and software. I also build tools for two parts of my life that reward careful planning — hiring teams and playing golf.
 
-| Project | What you can explore |
-| --- | --- |
-| [Janus Digital Talent Network Hub](https://decastrosilvarecruiting.github.io/decastro-os/portfolio/#work) | Rotate the 3D hiring workflow and follow a sample firmware engineering search from the initial brief to the recorded hiring decision. |
-| [De Castro OS](https://github.com/DeCastroSilvaRecruiting/decastro-os) | A browser-based workspace I built to evaluate business ideas, compare suppliers and track projects. |
-| [Course Guide Creator](https://github.com/DeCastroSilvaRecruiting/Course-Guide-Creator) | Map a golf course hole by hole, mark hazards and landing zones, then check live GPS distances during a round. |
-| [DCS Golf](https://github.com/DeCastroSilvaRecruiting/DCS_Golf) | My golf coaching website project, connecting my interest in player development with web design. |
+**[Explore my portfolio](https://decastrosilvarecruiting.github.io/decastro-os/portfolio/)** · [Try the 3D hiring walkthrough](https://decastrosilvarecruiting.github.io/decastro-os/portfolio/#work) · [View my experience](https://decastrosilvarecruiting.github.io/decastro-os/portfolio/#experience)
+
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://decastrosilvarecruiting.github.io/decastro-os/portfolio/#work"><img src="assets/janus.svg" width="100%" alt="Janus Digital Talent Network Hub"></a>
+<p>Follow a firmware engineering search through a 3D workflow, from the first hiring brief to the panel’s decision.</p>
+<a href="https://decastrosilvarecruiting.github.io/decastro-os/portfolio/#work"><b>Explore the hiring workflow ↗</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/DeCastroSilvaRecruiting/decastro-os"><img src="assets/os.svg" width="100%" alt="De Castro OS"></a>
+<p>Compare suppliers, evaluate business ideas and track the next steps for each project in one browser workspace.</p>
+<a href="https://github.com/DeCastroSilvaRecruiting/decastro-os"><b>Explore De Castro OS ↗</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/DeCastroSilvaRecruiting/Course-Guide-Creator"><img src="assets/course.svg" width="100%" alt="Course Guide Creator"></a>
+<p>Map landing zones and hazards before a round, then use live GPS distances to plan each shot on the course.</p>
+<a href="https://github.com/DeCastroSilvaRecruiting/Course-Guide-Creator"><b>View Course Guide Creator ↗</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/DeCastroSilvaRecruiting/DCS_Golf"><img src="assets/golf.svg" width="100%" alt="DCS Golf coaching"></a>
+<p>My golf coaching website brings together my interest in player development and web design.</p>
+<a href="https://github.com/DeCastroSilvaRecruiting/DCS_Golf"><b>View DCS Golf ↗</b></a>
+</td>
+</tr>
+</table>
 
 ## About me
 
-- 👋 Hi, I’m @DeCastroSilvaRecruiting
-- 👀 I’m interested in . Technical Professional teams, Developing with purpose, Golfing, Travelling, People 
-- 🌱 I’m currently learning . Power BI, Talent Acquisition 
-- 💞️ I’m looking to collaborate on this. Technical Recruitment focused on building digital teams comprised of Electronics and Hardware / Embedded Software/Firmware and Software Developers
-- 📫 How to reach me 
-- 😄 Pronouns: Tech Recruiter
-- ⚡ Fun fact: Im half Portuguese, Half German, but fully South African!!
+I’m interested in collaborating on technical recruitment and tools for building engineering teams. I’m also learning Power BI and enjoy travelling whenever I get the chance.
 
-<!---
-DeCastroSilvaRecruiting/DeCastroSilvaRecruiting is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Half Portuguese, half German and fully South African.
